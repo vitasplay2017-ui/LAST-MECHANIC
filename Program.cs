@@ -1,0 +1,1 @@
+// Android starts through MainActivity.cs (MonoGame AndroidGameActivity).\n
